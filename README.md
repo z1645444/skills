@@ -5,27 +5,29 @@
 ## Install
 
 ```bash
-# 安装到所有支持的 runtimes
-scripts/install.sh
+# 安装到所有支持的 harnesses
+scripts/skills.sh install
 
-# 安装到特定 runtime
-scripts/install.sh claude
-scripts/install.sh codex
-scripts/install.sh gemini
-scripts/install.sh antigravity
+# 安装到指定的一个或多个 harness
+scripts/skills.sh install claude codex
+scripts/skills.sh install antigravity
 
-# 卸载
-scripts/uninstall.sh
+# 卸载（默认全部，也可指定 harness）
+scripts/skills.sh uninstall
+scripts/skills.sh uninstall qoder qodercn
 ```
 
-安装目标路径：
+安装目标路径（均使用符号链接）：
 
-- Claude Code: `${CLAUDE_HOME:-$HOME/.claude}/skills`
-- Codex: `${CODEX_HOME:-$HOME/.codex}/skills`
-- Gemini CLI: `${GEMINI_HOME:-$HOME/.gemini}/extensions`
-- Antigravity: `${GEMINI_HOME:-$HOME/.gemini}/antigravity/skills`
-
-Claude、Codex 和 Antigravity 使用符号链接；Gemini CLI 需要复制并生成适配文件。
+- `codex`: `${CODEX_HOME:-$HOME/.codex}/skills`
+- `antigravity`: `${ANTIGRAVITY_HOME:-${GEMINI_HOME:-$HOME/.gemini}/config}/skills`
+- `qodercn`: `${QODERCN_CONFIG_DIR:-${QODERCN_HOME:-$HOME/.qodercn}}/skills`
+- `qoder`: `${QODER_CONFIG_DIR:-${QODER_HOME:-$HOME/.qoder}}/skills`
+- `claude`: `${CLAUDE_HOME:-$HOME/.claude}/skills`
+- `opencode`: `${OPENCODE_CONFIG_DIR:-${XDG_CONFIG_HOME:-$HOME/.config}/opencode}/skills`
+- `pi`: `${PI_CODING_AGENT_DIR:-${PI_HOME:-$HOME/.pi/agent}}/skills`
+- `kimi-code`: `${KIMI_HOME:-$HOME/.kimi}/skills`
+- `zcode`: `${ZCODE_HOME:-$HOME/.zcode}/skills`
 
 ## Skills
 

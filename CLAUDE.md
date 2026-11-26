@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-This repository is a personal skill hub. It contains skill definitions consumed by Claude Code, Codex, Gemini CLI, and Antigravity.
+This repository is a personal skill hub. It contains skill definitions consumed by Codex, Antigravity, Qoder CN, Qoder, Claude Code, OpenCode, Pi, Kimi Code, and ZCode.
 
 ## Working with Skills
 
@@ -11,16 +11,16 @@ This repository is a personal skill hub. It contains skill definitions consumed 
 
 ## After Changing Skills
 
-Run the install script to deploy changes to local agent runtimes:
+Run the skills management script to deploy changes to local agent harnesses:
 
 ```bash
-scripts/install.sh
+scripts/skills.sh install
 ```
 
 To remove installed skills:
 
 ```bash
-scripts/uninstall.sh
+scripts/skills.sh uninstall
 ```
 
 ## Adding a New Skill
@@ -29,7 +29,7 @@ scripts/uninstall.sh
 2. Create `skills/<group>/<skill-name>/SKILL.md`.
 3. Add `agents/` and `references/` if needed.
 4. Update `README.md` if the skill is meant for general use.
-5. Run `scripts/install.sh`.
+5. Run `scripts/skills.sh install`.
 
 ## What Not to Do
 

@@ -2,23 +2,22 @@
 
 Pagepack 是一组以 `pagepack-` 开头的可组合 skills，用于为 management system frontend project 生成仓库本地的 `.codebase/` 项目认知文档。
 
-它的目标不是替代 coding agent，而是让 Codex、Claude Code、Gemini CLI 等 agent 在改代码前先读取同一份项目上下文，减少 UI/UX 漂移、framework API 猜测和文件切分粒度错误。
+它的目标不是替代 coding agent，而是让 Codex、Claude Code 等 agent 在改代码前先读取同一份项目上下文，减少 UI/UX 漂移、framework API 猜测和文件切分粒度错误。
 
 `.codebase/` 支持两种用法：solo 一次性使用可加入 `.gitignore`；持续维护（Curated Pack）推荐纳入版本管理，手工编辑与 pagepack patch 共存。
 
 ## 安装
 
 ```bash
-scripts/install.sh
+scripts/skills.sh install
 ```
 
-默认安装到所有支持的 runtimes。只安装单个运行时：
+默认安装到所有支持的 harnesses。只安装指定 harness：
 
 ```bash
-scripts/install.sh codex
-scripts/install.sh claude
-scripts/install.sh gemini
-scripts/install.sh antigravity
+scripts/skills.sh install codex
+scripts/skills.sh install claude
+scripts/skills.sh install antigravity
 ```
 
 ## 首次使用
@@ -60,7 +59,7 @@ pagepack-suggest-adapters add note about SSR
 
 ### Adapter Subagents
 
-Claude Code、Codex CLI 和 Gemini CLI（experimental）支持在 `pagepack-init` 中按 knowledge 维度并行委托子代理：
+Claude Code 和 Codex CLI 支持在 `pagepack-init` 中按 knowledge 维度并行委托子代理：
 
 - `pagepack-overview-agent`
 - `pagepack-framework-agent`

@@ -34,13 +34,18 @@ description: One-line description of what this skill does.
 
 1. Create `skills/<group>/<skill-name>/SKILL.md`.
 2. Add optional `agents/` and `references/` as needed.
-3. Run `scripts/install.sh` to deploy to local agent runtimes.
+3. Run `scripts/skills.sh install` to deploy to local agent harnesses.
 
-## Supported Agents
+## Supported Harnesses
 
-- Claude Code: `~/.claude/skills/`
-- Codex: `~/.codex/skills/`
-- Gemini CLI: `~/.gemini/extensions/`
-- Antigravity: `~/.gemini/antigravity/skills/`
+- `codex`: `~/.codex/skills/`
+- `antigravity`: `~/.gemini/config/skills/`
+- `qodercn`: `~/.qodercn/skills/`
+- `qoder`: `~/.qoder/skills/`
+- `claude`: `~/.claude/skills/`
+- `opencode`: `~/.config/opencode/skills/`
+- `pi`: `~/.pi/agent/skills/`
+- `kimi-code`: `~/.kimi/skills/`
+- `zcode`: `~/.zcode/skills/`
 
-Claude, Codex, and Antigravity use symlinks. Gemini requires copied directories with generated adapter files.
+All supported harnesses use symlinks.
