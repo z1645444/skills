@@ -1,4 +1,6 @@
-# Skills
+# Skills (Deprecated)
+
+> **DEPRECATED**: 本仓库已归档停止维护，已与 `prompts` 仓库合并迁移至统一的 `agent-hub` 仓库。请前往 `agent-hub` 使用 `scripts/sync.sh` 或 `scripts/skills.sh`。
 
 一组让开发生活稍微轻松愉快点的 skills :D
 
